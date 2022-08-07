@@ -7,7 +7,7 @@ Everyone can contribute to make the Comfy scenario better!
 
 ### Windows OS:
 1. Download the latest release that we have published: <a href="https://github.com/ComfyFactory/ComfyFactorio/archive/develop.zip">
-    <img src="https://img.shields.io/github/tag/ComfyFactory/ComfyFactorio.svg?label=Develop" alt="Download">
+    <img src="https://img.shields.io/github/v/release/ComfyFactory/ComfyFactorio" alt="Download">
   </a>
 
 2. Thereafter, unzip the folder to your desktop and move the extracted folder to: ``%appdata%\Factorio\Scenarios\``.
@@ -19,7 +19,7 @@ Everyone can contribute to make the Comfy scenario better!
 
 ### MacOS:
 1. Download the latest release that we have published: <a href="https://github.com/ComfyFactory/ComfyFactorio/archive/develop.zip">
-    <img src="https://img.shields.io/github/tag/ComfyFactory/ComfyFactorio.svg?label=Develop" alt="Download">
+    <img src="https://img.shields.io/github/v/release/ComfyFactory/ComfyFactorio" alt="Download">
   </a>
 
 2. Thereafter, unzip the folder to your desktop and move the extracted folder to: ``~/Library/Application Support/factorio/scenarios/``.
