@@ -8,9 +8,7 @@ Everyone can contribute to make the Comfy scenario better!
 ### Windows OS:
 1. Download the latest release that we have published: <a href="https://github.com/ComfyFactory/ComfyFactorio/archive/develop.zip">
     <img src="https://img.shields.io/github/v/release/ComfyFactory/ComfyFactorio" alt="Download">
-  </a>
-
-1. Latest version for game version 1.1.110: <a href="https://github.com/ComfyFactory/ComfyFactorio/archive/refs/tags/1.0.375.zip">
+  </a><a href="https://github.com/ComfyFactory/ComfyFactorio/archive/refs/tags/1.0.375.zip">
     <img src="https://img.shields.io/badge/Factorio_1.1-latest-blue" alt="Download">
   </a>
 
