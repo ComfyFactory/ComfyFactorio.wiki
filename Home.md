@@ -9,6 +9,9 @@ Everyone can contribute to make the Comfy scenario better!
 1. Download the latest release that we have published: <a href="https://github.com/ComfyFactory/ComfyFactorio/archive/develop.zip">
     <img src="https://img.shields.io/github/v/release/ComfyFactory/ComfyFactorio" alt="Download">
   </a>
+1a. Latest version for game version 1.1.110: <a href="https://github.com/ComfyFactory/ComfyFactorio/releases/tag/1.0.375">
+    <img src="https://img.shields.io/github/v/release/ComfyFactory/ComfyFactorio" alt="Download">
+  </a>
 
 2. Thereafter, unzip the folder to your desktop and move the extracted folder to: ``%appdata%\Factorio\Scenarios\``.
 
